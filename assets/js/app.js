@@ -60,7 +60,7 @@ let stdsArr = [
 function createtable(arr) {
     let result = '';
 
-    arr.forEach((std, i) => {
+    //arr.forEach((std, i) => {
         result += `<tr id="${std.stdId}">
         <td>${i + 1}</td>
         <td>${std.fname}</td>
