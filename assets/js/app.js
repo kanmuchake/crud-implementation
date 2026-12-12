@@ -56,4 +56,34 @@ let stdsArr = [
     }
 ];
 
+// Create Table
+function createtable(arr) {
+    let result = '';
 
+    arr.forEach((std, i) => {
+        result += `<tr id="${std.stdId}">
+        <td>${i + 1}</td>
+        <td>${std.fname}</td>
+        <td>${std.lname}</td>
+        <td>${std.email}</td>
+        <td>${std.contact}</td>
+        <td>${std.bloodGroup}</td>
+
+        <td>
+        <button class="btn btn-sm btn-outline-info" data-id="${std.stdId}" onclick="onEdit(this)">
+        <i class="fa-solid fa-pen-to-square"></i>
+        </button>
+        </td>
+
+        <td>
+        <button class="btn btn-sm btn-outline-danger" data-id="${std.stdId}" onclick="onRemove(this)">
+        <i class="fa-solid fa-trash"></i>
+        </button>
+        </td>
+        </tr>`;
+    });
+
+    student.innerHTML = result;
+}
+
+createtable(stdsArr);
